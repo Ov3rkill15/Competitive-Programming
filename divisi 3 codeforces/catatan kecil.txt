@@ -1,0 +1,10 @@
+segment tree
+prefix sum
+
+
+update tree{
+for i = 1 to n do
+  s[i + n - 1] = T[i]
+for i = n / 2 to 1 do
+  s[i] = s[i x 2] + s[1 x 2 + 1]
+}
